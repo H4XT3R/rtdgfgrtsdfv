@@ -1,0 +1,530 @@
+--[=[
+ d888b  db    db d888888b      .d888b.      db      db    db  .d8b.  
+88' Y8b 88    88   `88'        VP  `8D      88      88    88 d8' `8b 
+88      88    88    88            odD'      88      88    88 88ooo88 
+88  ooo 88    88    88          .88'        88      88    88 88~~~88 
+88. ~8~ 88b  d88   .88.        j88.         88booo. 88b  d88 88   88    @uniquadev
+ Y888P  ~Y8888P' Y888888P      888888D      Y88888P ~Y8888P' YP   YP  CONVERTER 
+]=]
+
+-- Instances: 28 | Scripts: 9 | Modules: 0 | Tags: 0
+local G2L = {};
+
+-- StarterGui.MY HAX!!!!
+G2L["1"] = Instance.new("ScreenGui", game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"));
+G2L["1"]["Name"] = [[MY HAX!!!!]];
+G2L["1"]["ZIndexBehavior"] = Enum.ZIndexBehavior.Sibling;
+
+
+-- StarterGui.MY HAX!!!!.Frame
+G2L["2"] = Instance.new("Frame", G2L["1"]);
+G2L["2"]["BorderSizePixel"] = 0;
+G2L["2"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["2"]["Size"] = UDim2.new(0, 210, 0, 225);
+G2L["2"]["Position"] = UDim2.new(0.2322, 0, 0.25681, 0);
+G2L["2"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+
+
+-- StarterGui.MY HAX!!!!.Frame.DRAG
+G2L["3"] = Instance.new("LocalScript", G2L["2"]);
+G2L["3"]["Name"] = [[DRAG]];
+
+
+-- StarterGui.MY HAX!!!!.Frame.DRAG
+G2L["4"] = Instance.new("LocalScript", G2L["2"]);
+G2L["4"]["Name"] = [[DRAG]];
+
+
+-- StarterGui.MY HAX!!!!.Frame.UIStroke
+G2L["5"] = Instance.new("UIStroke", G2L["2"]);
+G2L["5"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+G2L["5"]["Thickness"] = 4.9;
+G2L["5"]["Color"] = Color3.fromRGB(86, 0, 128);
+
+
+-- StarterGui.MY HAX!!!!.Frame.TextLabel
+G2L["6"] = Instance.new("TextLabel", G2L["2"]);
+G2L["6"]["BorderSizePixel"] = 0;
+G2L["6"]["TextSize"] = 14;
+G2L["6"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["6"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["6"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["6"]["BackgroundTransparency"] = 1;
+G2L["6"]["Size"] = UDim2.new(0, 200, 0, 13);
+G2L["6"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["6"]["Text"] = [[PRE-H4XT3RGUI by DOMUS_MUNDI(V1.0)]];
+G2L["6"]["Position"] = UDim2.new(0.02527, 0, 0, 0);
+
+
+-- StarterGui.MY HAX!!!!.Frame.TextButton
+G2L["7"] = Instance.new("TextButton", G2L["2"]);
+G2L["7"]["BorderSizePixel"] = 0;
+G2L["7"]["TextSize"] = 14;
+G2L["7"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["7"]["BackgroundColor3"] = Color3.fromRGB(171, 0, 255);
+G2L["7"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["7"]["Size"] = UDim2.new(0, 76, 0, 25);
+G2L["7"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["7"]["Text"] = [[Rejoin]];
+G2L["7"]["Position"] = UDim2.new(0.02601, 0, 0.12444, 0);
+
+
+-- StarterGui.MY HAX!!!!.Frame.TextButton.LocalScript
+G2L["8"] = Instance.new("LocalScript", G2L["7"]);
+
+
+
+-- StarterGui.MY HAX!!!!.Frame.TextButton.UICorner
+G2L["9"] = Instance.new("UICorner", G2L["7"]);
+
+
+
+-- StarterGui.MY HAX!!!!.Frame.TextButton
+G2L["a"] = Instance.new("TextButton", G2L["2"]);
+G2L["a"]["BorderSizePixel"] = 0;
+G2L["a"]["TextSize"] = 14;
+G2L["a"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["a"]["BackgroundColor3"] = Color3.fromRGB(171, 0, 255);
+G2L["a"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["a"]["Size"] = UDim2.new(0, 76, 0, 30);
+G2L["a"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["a"]["Text"] = [[INF jump]];
+G2L["a"]["Position"] = UDim2.new(0.02601, 0, 0.28444, 0);
+
+
+-- StarterGui.MY HAX!!!!.Frame.TextButton.LocalScript
+G2L["b"] = Instance.new("LocalScript", G2L["a"]);
+
+
+
+-- StarterGui.MY HAX!!!!.Frame.TextButton.UICorner
+G2L["c"] = Instance.new("UICorner", G2L["a"]);
+
+
+
+-- StarterGui.MY HAX!!!!.Frame.TextButton
+G2L["d"] = Instance.new("TextButton", G2L["2"]);
+G2L["d"]["BorderSizePixel"] = 0;
+G2L["d"]["TextSize"] = 14;
+G2L["d"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["d"]["BackgroundColor3"] = Color3.fromRGB(171, 0, 255);
+G2L["d"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["d"]["Size"] = UDim2.new(0, 76, 0, 30);
+G2L["d"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["d"]["Text"] = [[Fly]];
+G2L["d"]["Position"] = UDim2.new(0.02601, 0, 0.46222, 0);
+
+
+-- StarterGui.MY HAX!!!!.Frame.TextButton.LocalScript
+G2L["e"] = Instance.new("LocalScript", G2L["d"]);
+
+
+
+-- StarterGui.MY HAX!!!!.Frame.TextButton.UICorner
+G2L["f"] = Instance.new("UICorner", G2L["d"]);
+
+
+
+-- StarterGui.MY HAX!!!!.Frame.TextButton
+G2L["10"] = Instance.new("TextButton", G2L["2"]);
+G2L["10"]["BorderSizePixel"] = 0;
+G2L["10"]["TextSize"] = 14;
+G2L["10"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["10"]["BackgroundColor3"] = Color3.fromRGB(171, 0, 255);
+G2L["10"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["10"]["Size"] = UDim2.new(0, 76, 0, 30);
+G2L["10"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["10"]["Text"] = [[Give TPTool]];
+G2L["10"]["Position"] = UDim2.new(0.02601, 0, 0.64889, 0);
+
+
+-- StarterGui.MY HAX!!!!.Frame.TextButton.LocalScript
+G2L["11"] = Instance.new("LocalScript", G2L["10"]);
+
+
+
+-- StarterGui.MY HAX!!!!.Frame.TextButton.UICorner
+G2L["12"] = Instance.new("UICorner", G2L["10"]);
+
+
+
+-- StarterGui.MY HAX!!!!.Frame.Walkspeed
+G2L["13"] = Instance.new("TextBox", G2L["2"]);
+G2L["13"]["CursorPosition"] = -1;
+G2L["13"]["Name"] = [[Walkspeed]];
+G2L["13"]["BorderSizePixel"] = 0;
+G2L["13"]["TextWrapped"] = true;
+G2L["13"]["TextSize"] = 14;
+G2L["13"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["13"]["TextScaled"] = true;
+G2L["13"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["13"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["13"]["PlaceholderText"] = [[type numbers here]];
+G2L["13"]["Size"] = UDim2.new(0, 88, 0, 20);
+G2L["13"]["Position"] = UDim2.new(0.46994, 0, 0.12444, 0);
+G2L["13"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["13"]["Text"] = [[]];
+
+
+-- StarterGui.MY HAX!!!!.Frame.TextButton
+G2L["14"] = Instance.new("TextButton", G2L["2"]);
+G2L["14"]["BorderSizePixel"] = 0;
+G2L["14"]["TextSize"] = 14;
+G2L["14"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["14"]["BackgroundColor3"] = Color3.fromRGB(171, 0, 255);
+G2L["14"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["14"]["Size"] = UDim2.new(0, 105, 0, 30);
+G2L["14"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["14"]["Text"] = [[Set walkspeed]];
+G2L["14"]["Position"] = UDim2.new(0.43254, 0, 0.28444, 0);
+
+
+-- StarterGui.MY HAX!!!!.Frame.TextButton.LocalScript
+G2L["15"] = Instance.new("LocalScript", G2L["14"]);
+
+
+
+-- StarterGui.MY HAX!!!!.Frame.TextButton.UICorner
+G2L["16"] = Instance.new("UICorner", G2L["14"]);
+
+
+
+-- StarterGui.MY HAX!!!!.Frame.TextButton
+G2L["17"] = Instance.new("TextButton", G2L["2"]);
+G2L["17"]["BorderSizePixel"] = 0;
+G2L["17"]["TextSize"] = 14;
+G2L["17"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["17"]["BackgroundColor3"] = Color3.fromRGB(171, 0, 255);
+G2L["17"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["17"]["Size"] = UDim2.new(0, 105, 0, 30);
+G2L["17"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["17"]["Text"] = [[Teleport front]];
+G2L["17"]["Position"] = UDim2.new(0.43254, 0, 0.46222, 0);
+
+
+-- StarterGui.MY HAX!!!!.Frame.TextButton.LocalScript
+G2L["18"] = Instance.new("LocalScript", G2L["17"]);
+
+
+
+-- StarterGui.MY HAX!!!!.Frame.TextButton.UICorner
+G2L["19"] = Instance.new("UICorner", G2L["17"]);
+
+
+
+-- StarterGui.MY HAX!!!!.Frame.TextButton
+G2L["1a"] = Instance.new("TextButton", G2L["2"]);
+G2L["1a"]["BorderSizePixel"] = 0;
+G2L["1a"]["TextSize"] = 14;
+G2L["1a"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["1a"]["BackgroundColor3"] = Color3.fromRGB(171, 0, 255);
+G2L["1a"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["1a"]["Size"] = UDim2.new(0, 105, 0, 30);
+G2L["1a"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["1a"]["Text"] = [[Reset characters]];
+G2L["1a"]["Position"] = UDim2.new(0.43254, 0, 0.64889, 0);
+
+
+-- StarterGui.MY HAX!!!!.Frame.TextButton.LocalScript
+G2L["1b"] = Instance.new("LocalScript", G2L["1a"]);
+
+
+
+-- StarterGui.MY HAX!!!!.Frame.TextButton.UICorner
+G2L["1c"] = Instance.new("UICorner", G2L["1a"]);
+
+
+
+-- StarterGui.MY HAX!!!!.Frame.DRAG
+local function C_3()
+local script = G2L["3"];
+	local frame = script.Parent
+	local dragging = false
+	local dragInput, mousePos, framePos
+	
+	frame.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+			dragging = true
+			mousePos = input.Position
+			framePos = frame.Position
+	
+			input.Changed:Connect(function()
+				if input.UserInputState == Enum.UserInputState.End then
+					dragging = false
+				end
+			end)
+		end
+	end)
+	
+	frame.InputChanged:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch then
+			dragInput = input
+		end
+	end)
+	
+	game:GetService("UserInputService").InputChanged:Connect(function(input)
+		if input == dragInput and dragging then
+			local delta = input.Position - mousePos
+			frame.Position = UDim2.new(
+				framePos.X.Scale,
+				framePos.X.Offset + delta.X,
+				framePos.Y.Scale,
+				framePos.Y.Offset + delta.Y
+			)
+		end
+	end)
+	
+end;
+task.spawn(C_3);
+-- StarterGui.MY HAX!!!!.Frame.DRAG
+local function C_4()
+local script = G2L["4"];
+	local frame = script.Parent
+	
+	local dragging = false
+	local dragInput, dragStart, startPos
+	
+	frame.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 then
+			dragging = true
+			dragStart = input.Position
+			startPos = frame.Position
+	
+			input.Changed:Connect(function()
+				if input.UserInputState == Enum.UserInputState.End then
+					dragging = false
+				end
+			end)
+		end
+	end)
+	
+	frame.InputChanged:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseMovement then
+			dragInput = input
+		end
+	end)
+	
+	game:GetService("UserInputService").InputChanged:Connect(function(input)
+		if input == dragInput and dragging then
+			local delta = input.Position - dragStart
+			frame.Position = UDim2.new(startPos.X.Scale, startPos.X.Offset + delta.X, startPos.Y.Scale, startPos.Y.Offset + delta.Y)
+		end
+	end)
+	
+	
+end;
+task.spawn(C_4);
+-- StarterGui.MY HAX!!!!.Frame.TextButton.LocalScript
+local function C_8()
+local script = G2L["8"];
+	local button = script.Parent
+	local TeleportService = game:GetService("TeleportService")
+	local Players = game:GetService("Players")
+	
+	button.MouseButton1Click:Connect(function()
+		local player = Players.LocalPlayer
+		local placeId = game.PlaceId
+		TeleportService:Teleport(placeId, player)
+	end)
+	
+	
+end;
+task.spawn(C_8);
+-- StarterGui.MY HAX!!!!.Frame.TextButton.LocalScript
+local function C_b()
+local script = G2L["b"];
+	local button = script.Parent
+	local player = game.Players.LocalPlayer
+	local active = false
+	local conn
+	
+	button.MouseButton1Click:Connect(function()
+		local character = player.Character or player.CharacterAdded:Wait()
+		local humanoid = character:WaitForChild("Humanoid")
+	
+		if not active then
+			active = true
+			button.Text = "INF jump: ON"
+	
+			humanoid.UseJumpPower = true
+			humanoid.JumpPower = 50
+	
+			conn = humanoid:GetPropertyChangedSignal("Jump"):Connect(function()
+				if humanoid.Jump then
+					humanoid:ChangeState(Enum.HumanoidStateType.Jumping)
+				end
+			end)
+		else
+			active = false
+			button.Text = "INF jump: OFF"
+	
+			if conn then
+				conn:Disconnect()
+				conn = nil
+			end
+		end
+	end)
+	
+end;
+task.spawn(C_b);
+-- StarterGui.MY HAX!!!!.Frame.TextButton.LocalScript
+local function C_e()
+local script = G2L["e"];
+	local UIS = game:GetService("UserInputService")
+	local RunService = game:GetService("RunService")
+	local Players = game:GetService("Players")
+	
+	local player = Players.LocalPlayer
+	local char = player.Character or player.CharacterAdded:Wait()
+	local hrp = char:WaitForChild("HumanoidRootPart")
+	local hum = char:WaitForChild("Humanoid")
+	
+	local flying = false
+	local speed = 50
+	local gyro
+	local vel
+	
+	local button = script.Parent
+	
+	local function startFly()
+		flying = true
+		hum.PlatformStand = true
+	
+		gyro = Instance.new("BodyGyro")
+		gyro.MaxTorque = Vector3.new(1e5,1e5,1e5)
+		gyro.P = 1e4
+		gyro.CFrame = hrp.CFrame
+		gyro.Parent = hrp
+	
+		vel = Instance.new("BodyVelocity")
+		vel.MaxForce = Vector3.new(1e5,1e5,1e5)
+		vel.Velocity = Vector3.zero
+		vel.Parent = hrp
+	end
+	
+	local function stopFly()
+		flying = false
+		hum.PlatformStand = false
+		if gyro then gyro:Destroy() gyro = nil end
+		if vel then vel:Destroy() vel = nil end
+	end
+	
+	button.MouseButton1Click:Connect(function()
+		if flying then
+			stopFly()
+		else
+			startFly()
+		end
+	end)
+	
+	RunService.RenderStepped:Connect(function()
+		if flying and gyro and vel then
+			local cam = workspace.CurrentCamera
+			gyro.CFrame = cam.CFrame
+	
+			local moveDir = Vector3.zero
+			if UIS:IsKeyDown(Enum.KeyCode.W) then
+				moveDir += cam.CFrame.LookVector
+			end
+			if UIS:IsKeyDown(Enum.KeyCode.S) then
+				moveDir -= cam.CFrame.LookVector
+			end
+			if UIS:IsKeyDown(Enum.KeyCode.A) then
+				moveDir -= cam.CFrame.RightVector
+			end
+			if UIS:IsKeyDown(Enum.KeyCode.D) then
+				moveDir += cam.CFrame.RightVector
+			end
+	
+			moveDir += hum.MoveDirection 
+	
+			if moveDir.Magnitude > 0 then
+				vel.Velocity = moveDir.Unit * speed
+			else
+				vel.Velocity = Vector3.zero
+			end
+		end
+	end)
+	
+end;
+task.spawn(C_e);
+-- StarterGui.MY HAX!!!!.Frame.TextButton.LocalScript
+local function C_11()
+local script = G2L["11"];
+	local button = script.Parent
+	local player = game.Players.LocalPlayer
+	
+	button.MouseButton1Click:Connect(function()
+		local tool = Instance.new("Tool")
+		tool.RequiresHandle = false
+		tool.Name = "TPTool"
+		tool.Parent = player.Backpack
+	
+		tool.Activated:Connect(function()
+			local mouse = player:GetMouse()
+			if mouse.Target then
+				player.Character:MoveTo(mouse.Hit.p + Vector3.new(0,3,0))
+			end
+		end)
+	end)
+	
+end;
+task.spawn(C_11);
+-- StarterGui.MY HAX!!!!.Frame.TextButton.LocalScript
+local function C_15()
+local script = G2L["15"];
+	local button = script.Parent 
+	local textBox = script.Parent.Parent:WaitForChild("Walkspeed")
+	local player = game.Players.LocalPlayer
+	
+	button.MouseButton1Click:Connect(function()
+		local character = player.Character or player.CharacterAdded:Wait()
+		local humanoid = character:WaitForChild("Humanoid")
+	
+		local speed = tonumber(textBox.Text)
+		if speed then
+			humanoid.WalkSpeed = speed
+		end
+	end)
+	
+	
+end;
+task.spawn(C_15);
+-- StarterGui.MY HAX!!!!.Frame.TextButton.LocalScript
+local function C_18()
+local script = G2L["18"];
+	local button = script.Parent
+	local player = game.Players.LocalPlayer
+	
+	button.MouseButton1Click:Connect(function()
+		local char = player.Character or player.CharacterAdded:Wait()
+		local hrp = char:WaitForChild("HumanoidRootPart")
+		local forward = hrp.CFrame.LookVector
+		hrp.CFrame = hrp.CFrame + (forward * 35)
+	end)
+	
+	
+	
+end;
+task.spawn(C_18);
+-- StarterGui.MY HAX!!!!.Frame.TextButton.LocalScript
+local function C_1b()
+local script = G2L["1b"];
+	local button = script.Parent
+	local player = game.Players.LocalPlayer
+	
+	button.MouseButton1Click:Connect(function()
+		local character = player.Character or player.CharacterAdded:Wait()
+		local humanoid = character:FindFirstChild("Humanoid")
+		if humanoid then
+			humanoid.Health = 0
+		end
+	end)
+	
+	
+	
+	
+end;
+task.spawn(C_1b);
+
+return G2L["1"], require;d
